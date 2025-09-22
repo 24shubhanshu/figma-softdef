@@ -1,12 +1,41 @@
-# React + Vite
+# My App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React project built with [Vite](https://vitejs.dev/) for fast development and optimized builds.  
 
-Currently, two official plugins are available:
+## 🚀 Features
+- ⚡ Lightning-fast bundling with Vite  
+- ⚛️ React 18 with JSX support  
+- 🎨 Easy styling with CSS / Tailwind (if added)  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+## 🛠️ How I Built This Project
+Here’s the step-by-step process I followed to set up this project:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Created the project using Vite**  
+   ```bash
+   npm create vite@latest my-app
+
+   Selected React as the framework.
+2.Installed dependencies
+cd my-app
+npm install
+3.Set up ESLint for linting and clean code.
+Configured rules in eslint.config.js.
+4.Configured project files
+
+Edited index.html as the entry point.
+
+Added App.jsx and main.jsx inside src/.
+
+Added .gitignore to keep node_modules and build files out of Git.
+
+5.Initialized Git & pushed to GitHub
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/your-username/my-app.git
+git push -u origin main
+
+6.Started development server
+  npm run dev
